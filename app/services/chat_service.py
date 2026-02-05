@@ -9,7 +9,7 @@ class ChatService:
         self.prompts = get_prompts()
 
     async def chat(self, req: ChatRequest) -> ChatResponse:
-        system_prompt = self.prompts["chat"]["system"]
+        system_prompt = self.prompts["agent"]["system"]
 
         messages = [
             {"role": "system", "content": system_prompt},

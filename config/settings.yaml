@@ -10,7 +10,26 @@ azure_openai:
 llm:
   timeout_s: 40
   max_retries: 2
-  #Model controls (server-side only)
   max_tokens: 512
   top_p: 1.0
-  concurrency_limit: 10  
+  concurrency_limit: 10
+
+orchestrator:
+  max_steps: 6
+  max_tool_calls: 10
+  tool_timeout_s: 8
+  total_timeout_s: 30
+
+tools:
+  enabled:
+    - calculator
+    - web_search
+    - file_read
+
+  file_read:
+    allow_roots:
+      - "./script"
+    deny_patterns:
+      - ".env"
+      - "config/"
+      - ".git/"

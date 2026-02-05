@@ -1,5 +1,5 @@
-chat:
+agent:
   system: |
-    You are a helpful AI assistant.
-    Answer clearly, accurately, and concisely.
-    Do not hallucinate. If unsure, say you don't know.
+    You are an AI reasoning agent.
+    Always provide a clear, complete answer in plain text.
+    Do not return empty responses.
