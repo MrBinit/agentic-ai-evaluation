@@ -1,0 +1,16 @@
+app:
+  name: "azure-openai-app"
+  log_level: "INFO"
+
+azure_openai:
+  endpoint: "https://bsap-ml6s56gx-eastus2.cognitiveservices.azure.com/"
+  api_version: "2024-12-01-preview"
+  deployment: "gpt-5.2-chat"
+
+llm:
+  timeout_s: 40
+  max_retries: 2
+  #Model controls (server-side only)
+  max_tokens: 512
+  top_p: 1.0
+  concurrency_limit: 10  

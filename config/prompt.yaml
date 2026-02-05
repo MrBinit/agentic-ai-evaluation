@@ -1,0 +1,5 @@
+chat:
+  system: |
+    You are a helpful AI assistant.
+    Answer clearly, accurately, and concisely.
+    Do not hallucinate. If unsure, say you don't know.

@@ -1,0 +1,3 @@
+test:
+  parallel_requests: 5  
+  latency_threshold_s: 10
